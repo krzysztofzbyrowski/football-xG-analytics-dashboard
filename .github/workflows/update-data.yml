@@ -1,0 +1,46 @@
+name: Aktualizacja danych
+
+on:
+  schedule:
+    # Codziennie o 05:30 i 16:30 UTC (06:30 i 17:30 czasu polskiego zimą).
+    # football-data.co.uk aktualizuje wyniki i terminarze kilka razy w tygodniu.
+    - cron: "30 5 * * *"
+    - cron: "30 16 * * *"
+  workflow_dispatch: {}   # przycisk "Run workflow" do ręcznego uruchomienia
+
+permissions:
+  contents: write         # pozwala zapisać zaktualizowane dane w repozytorium
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Uruchom pipeline
+        env:
+          TZ: Europe/Warsaw
+        run: python run_pipeline.py
+
+      - name: Zapisz zmiany w repozytorium
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add extension/data config/teams.json data/alerts_state.json
+          # Pomijamy commit, gdy zmieniła się tylko data wygenerowania w index.json (brak nowych meczów)
+          CHANGED=$(git diff --cached --name-only | grep -v '^extension/data/index.json$' || true)
+          if [ -z "$CHANGED" ]; then
+            echo "Brak nowych danych."
+          else
+            git commit -m "Aktualizacja danych $(date +'%Y-%m-%d %H:%M')"
+            git push
+          fi

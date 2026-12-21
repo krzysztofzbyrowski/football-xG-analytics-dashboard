@@ -1,0 +1,2208 @@
+{
+  "ARG": {
+    "season": "2026",
+    "teams": {
+      "Aldosivi": {
+        "aliases": []
+      },
+      "Argentinos Jrs": {
+        "aliases": []
+      },
+      "Atl. Tucuman": {
+        "aliases": []
+      },
+      "Banfield": {
+        "aliases": []
+      },
+      "Barracas Central": {
+        "aliases": []
+      },
+      "Belgrano": {
+        "aliases": []
+      },
+      "Boca Juniors": {
+        "aliases": []
+      },
+      "Central Cordoba": {
+        "aliases": []
+      },
+      "Defensa y Justicia": {
+        "aliases": []
+      },
+      "Dep. Riestra": {
+        "aliases": []
+      },
+      "Estudiantes L.P.": {
+        "aliases": []
+      },
+      "Estudiantes Rio Cuarto": {
+        "aliases": []
+      },
+      "Gimnasia L.P.": {
+        "aliases": []
+      },
+      "Gimnasia Mendoza": {
+        "aliases": []
+      },
+      "Huracan": {
+        "aliases": []
+      },
+      "Ind. Rivadavia": {
+        "aliases": []
+      },
+      "Independiente": {
+        "aliases": []
+      },
+      "Instituto": {
+        "aliases": []
+      },
+      "Lanus": {
+        "aliases": []
+      },
+      "Newells Old Boys": {
+        "aliases": []
+      },
+      "Platense": {
+        "aliases": []
+      },
+      "Racing Club": {
+        "aliases": []
+      },
+      "River Plate": {
+        "aliases": []
+      },
+      "Rosario Central": {
+        "aliases": []
+      },
+      "San Lorenzo": {
+        "aliases": []
+      },
+      "Sarmiento Junin": {
+        "aliases": []
+      },
+      "Talleres Cordoba": {
+        "aliases": []
+      },
+      "Tigre": {
+        "aliases": []
+      },
+      "Union de Santa Fe": {
+        "aliases": []
+      },
+      "Velez Sarsfield": {
+        "aliases": []
+      }
+    }
+  },
+  "AUT": {
+    "season": "2026/2027",
+    "teams": {
+      "A. Lustenau": {
+        "aliases": []
+      },
+      "Altach": {
+        "aliases": []
+      },
+      "Austria Vienna": {
+        "aliases": []
+      },
+      "Grazer AK": {
+        "aliases": []
+      },
+      "Hartberg": {
+        "aliases": []
+      },
+      "LASK": {
+        "aliases": []
+      },
+      "Ried": {
+        "aliases": []
+      },
+      "SK Rapid": {
+        "aliases": []
+      },
+      "Salzburg": {
+        "aliases": []
+      },
+      "Sturm Graz": {
+        "aliases": []
+      },
+      "Tirol": {
+        "aliases": []
+      },
+      "Wolfsberger AC": {
+        "aliases": []
+      }
+    }
+  },
+  "B1": {
+    "season": "2026/2027",
+    "teams": {
+      "Anderlecht": {
+        "aliases": []
+      },
+      "Antwerp": {
+        "aliases": []
+      },
+      "Beveren": {
+        "aliases": []
+      },
+      "Cercle Brugge": {
+        "aliases": []
+      },
+      "Charleroi": {
+        "aliases": []
+      },
+      "Club Brugge": {
+        "aliases": []
+      },
+      "Genk": {
+        "aliases": []
+      },
+      "Gent": {
+        "aliases": []
+      },
+      "Kortrijk": {
+        "aliases": []
+      },
+      "Lommel SK": {
+        "aliases": []
+      },
+      "Mechelen": {
+        "aliases": []
+      },
+      "Oud-Heverlee Leuven": {
+        "aliases": []
+      },
+      "RAAL La Louviere": {
+        "aliases": []
+      },
+      "St Truiden": {
+        "aliases": []
+      },
+      "St. Gilloise": {
+        "aliases": []
+      },
+      "Standard": {
+        "aliases": []
+      },
+      "Waregem": {
+        "aliases": []
+      },
+      "Westerlo": {
+        "aliases": []
+      }
+    }
+  },
+  "BRA": {
+    "season": "2026",
+    "teams": {
+      "Athletico-PR": {
+        "aliases": []
+      },
+      "Atletico-MG": {
+        "aliases": []
+      },
+      "Bahia": {
+        "aliases": []
+      },
+      "Botafogo RJ": {
+        "aliases": []
+      },
+      "Bragantino": {
+        "aliases": []
+      },
+      "Chapecoense-SC": {
+        "aliases": []
+      },
+      "Corinthians": {
+        "aliases": []
+      },
+      "Coritiba": {
+        "aliases": []
+      },
+      "Cruzeiro": {
+        "aliases": []
+      },
+      "Flamengo RJ": {
+        "aliases": []
+      },
+      "Fluminense": {
+        "aliases": []
+      },
+      "Gremio": {
+        "aliases": []
+      },
+      "Internacional": {
+        "aliases": []
+      },
+      "Mirassol": {
+        "aliases": []
+      },
+      "Palmeiras": {
+        "aliases": []
+      },
+      "Remo": {
+        "aliases": []
+      },
+      "Santos": {
+        "aliases": []
+      },
+      "Sao Paulo": {
+        "aliases": []
+      },
+      "Vasco": {
+        "aliases": []
+      },
+      "Vitoria": {
+        "aliases": []
+      }
+    }
+  },
+  "CHN": {
+    "season": "2026",
+    "teams": {
+      "Beijing Guoan": {
+        "aliases": []
+      },
+      "Chengdu Rongcheng": {
+        "aliases": []
+      },
+      "Chongqing Tonglianglong": {
+        "aliases": []
+      },
+      "Dalian Yingbo": {
+        "aliases": []
+      },
+      "Henan Songshan Longmen": {
+        "aliases": []
+      },
+      "Liaoning Tieren": {
+        "aliases": []
+      },
+      "Qingdao Hainiu": {
+        "aliases": []
+      },
+      "Qingdao West Coast": {
+        "aliases": []
+      },
+      "Shandong Taishan": {
+        "aliases": []
+      },
+      "Shanghai Port": {
+        "aliases": []
+      },
+      "Shanghai Shenhua": {
+        "aliases": []
+      },
+      "Shenzhen Xinpengcheng": {
+        "aliases": []
+      },
+      "Tianjin Jinmen Tiger": {
+        "aliases": []
+      },
+      "Wuhan Three Towns": {
+        "aliases": []
+      },
+      "Yunnan Yukun": {
+        "aliases": []
+      },
+      "Zhejiang Professional": {
+        "aliases": []
+      }
+    }
+  },
+  "D1": {
+    "season": "2026/2027",
+    "teams": {
+      "Augsburg": {
+        "aliases": []
+      },
+      "Bayern Munich": {
+        "aliases": []
+      },
+      "Dortmund": {
+        "aliases": []
+      },
+      "Ein Frankfurt": {
+        "aliases": []
+      },
+      "Elversberg": {
+        "aliases": []
+      },
+      "FC Koln": {
+        "aliases": []
+      },
+      "Freiburg": {
+        "aliases": []
+      },
+      "Hamburg": {
+        "aliases": []
+      },
+      "Hoffenheim": {
+        "aliases": []
+      },
+      "Leverkusen": {
+        "aliases": []
+      },
+      "M'gladbach": {
+        "aliases": []
+      },
+      "Mainz": {
+        "aliases": []
+      },
+      "Paderborn": {
+        "aliases": []
+      },
+      "RB Leipzig": {
+        "aliases": []
+      },
+      "Schalke 04": {
+        "aliases": []
+      },
+      "Stuttgart": {
+        "aliases": []
+      },
+      "Union Berlin": {
+        "aliases": []
+      },
+      "Werder Bremen": {
+        "aliases": []
+      }
+    }
+  },
+  "D2": {
+    "season": "2026/2027",
+    "teams": {
+      "Bielefeld": {
+        "aliases": []
+      },
+      "Bochum": {
+        "aliases": []
+      },
+      "Braunschweig": {
+        "aliases": []
+      },
+      "Cottbus": {
+        "aliases": []
+      },
+      "Darmstadt": {
+        "aliases": []
+      },
+      "Dresden": {
+        "aliases": []
+      },
+      "Greuther Furth": {
+        "aliases": []
+      },
+      "Hannover": {
+        "aliases": []
+      },
+      "Heidenheim": {
+        "aliases": []
+      },
+      "Hertha": {
+        "aliases": []
+      },
+      "Holstein Kiel": {
+        "aliases": []
+      },
+      "Kaiserslautern": {
+        "aliases": []
+      },
+      "Karlsruhe": {
+        "aliases": []
+      },
+      "Magdeburg": {
+        "aliases": []
+      },
+      "Nurnberg": {
+        "aliases": []
+      },
+      "Osnabruck": {
+        "aliases": []
+      },
+      "St Pauli": {
+        "aliases": []
+      },
+      "Wolfsburg": {
+        "aliases": []
+      }
+    }
+  },
+  "DNK": {
+    "season": "2026/2027",
+    "teams": {
+      "Aarhus": {
+        "aliases": []
+      },
+      "Brondby": {
+        "aliases": []
+      },
+      "FC Copenhagen": {
+        "aliases": []
+      },
+      "Horsens": {
+        "aliases": []
+      },
+      "Lyngby": {
+        "aliases": []
+      },
+      "Midtjylland": {
+        "aliases": []
+      },
+      "Nordsjaelland": {
+        "aliases": []
+      },
+      "Odense": {
+        "aliases": []
+      },
+      "Randers FC": {
+        "aliases": []
+      },
+      "Silkeborg": {
+        "aliases": []
+      },
+      "Sonderjyske": {
+        "aliases": []
+      },
+      "Viborg": {
+        "aliases": []
+      }
+    }
+  },
+  "E0": {
+    "season": "2026/2027",
+    "teams": {
+      "Arsenal": {
+        "aliases": []
+      },
+      "Aston Villa": {
+        "aliases": []
+      },
+      "Bournemouth": {
+        "aliases": []
+      },
+      "Brentford": {
+        "aliases": []
+      },
+      "Brighton": {
+        "aliases": []
+      },
+      "Chelsea": {
+        "aliases": []
+      },
+      "Coventry": {
+        "aliases": []
+      },
+      "Crystal Palace": {
+        "aliases": []
+      },
+      "Everton": {
+        "aliases": []
+      },
+      "Fulham": {
+        "aliases": []
+      },
+      "Hull": {
+        "aliases": []
+      },
+      "Ipswich": {
+        "aliases": []
+      },
+      "Leeds": {
+        "aliases": []
+      },
+      "Liverpool": {
+        "aliases": []
+      },
+      "Man City": {
+        "aliases": []
+      },
+      "Man United": {
+        "aliases": []
+      },
+      "Newcastle": {
+        "aliases": []
+      },
+      "Nott'm Forest": {
+        "aliases": []
+      },
+      "Sunderland": {
+        "aliases": []
+      },
+      "Tottenham": {
+        "aliases": []
+      }
+    }
+  },
+  "E1": {
+    "season": "2026/2027",
+    "teams": {
+      "Birmingham": {
+        "aliases": []
+      },
+      "Blackburn": {
+        "aliases": []
+      },
+      "Bolton": {
+        "aliases": []
+      },
+      "Bristol City": {
+        "aliases": []
+      },
+      "Burnley": {
+        "aliases": []
+      },
+      "Cardiff": {
+        "aliases": []
+      },
+      "Charlton": {
+        "aliases": []
+      },
+      "Derby": {
+        "aliases": []
+      },
+      "Lincoln": {
+        "aliases": []
+      },
+      "Middlesbrough": {
+        "aliases": []
+      },
+      "Millwall": {
+        "aliases": []
+      },
+      "Norwich": {
+        "aliases": []
+      },
+      "Portsmouth": {
+        "aliases": []
+      },
+      "Preston": {
+        "aliases": []
+      },
+      "QPR": {
+        "aliases": []
+      },
+      "Sheffield United": {
+        "aliases": []
+      },
+      "Southampton": {
+        "aliases": []
+      },
+      "Stoke": {
+        "aliases": []
+      },
+      "Swansea": {
+        "aliases": []
+      },
+      "Watford": {
+        "aliases": []
+      },
+      "West Brom": {
+        "aliases": []
+      },
+      "West Ham": {
+        "aliases": []
+      },
+      "Wolves": {
+        "aliases": []
+      },
+      "Wrexham": {
+        "aliases": []
+      }
+    }
+  },
+  "E2": {
+    "season": "2026/2027",
+    "teams": {
+      "AFC Wimbledon": {
+        "aliases": []
+      },
+      "Barnsley": {
+        "aliases": []
+      },
+      "Blackpool": {
+        "aliases": []
+      },
+      "Bradford": {
+        "aliases": []
+      },
+      "Bromley": {
+        "aliases": []
+      },
+      "Burton": {
+        "aliases": []
+      },
+      "Cambridge": {
+        "aliases": []
+      },
+      "Doncaster": {
+        "aliases": []
+      },
+      "Huddersfield": {
+        "aliases": []
+      },
+      "Leicester": {
+        "aliases": []
+      },
+      "Leyton Orient": {
+        "aliases": []
+      },
+      "Luton": {
+        "aliases": []
+      },
+      "Mansfield": {
+        "aliases": []
+      },
+      "Milton Keynes Dons": {
+        "aliases": []
+      },
+      "Notts County": {
+        "aliases": []
+      },
+      "Oxford": {
+        "aliases": []
+      },
+      "Peterboro": {
+        "aliases": []
+      },
+      "Plymouth": {
+        "aliases": []
+      },
+      "Reading": {
+        "aliases": []
+      },
+      "Sheffield Weds": {
+        "aliases": []
+      },
+      "Stevenage": {
+        "aliases": []
+      },
+      "Stockport": {
+        "aliases": []
+      },
+      "Wigan": {
+        "aliases": []
+      },
+      "Wycombe": {
+        "aliases": []
+      }
+    }
+  },
+  "E3": {
+    "season": "2026/2027",
+    "teams": {
+      "Accrington": {
+        "aliases": []
+      },
+      "Barnet": {
+        "aliases": []
+      },
+      "Bristol Rvs": {
+        "aliases": []
+      },
+      "Cheltenham": {
+        "aliases": []
+      },
+      "Chesterfield": {
+        "aliases": []
+      },
+      "Colchester": {
+        "aliases": []
+      },
+      "Crawley Town": {
+        "aliases": []
+      },
+      "Crewe": {
+        "aliases": []
+      },
+      "Exeter": {
+        "aliases": []
+      },
+      "Fleetwood Town": {
+        "aliases": []
+      },
+      "Gillingham": {
+        "aliases": []
+      },
+      "Grimsby": {
+        "aliases": []
+      },
+      "Newport County": {
+        "aliases": []
+      },
+      "Northampton": {
+        "aliases": []
+      },
+      "Oldham": {
+        "aliases": []
+      },
+      "Port Vale": {
+        "aliases": []
+      },
+      "Rochdale": {
+        "aliases": []
+      },
+      "Rotherham": {
+        "aliases": []
+      },
+      "Salford": {
+        "aliases": []
+      },
+      "Shrewsbury": {
+        "aliases": []
+      },
+      "Swindon": {
+        "aliases": []
+      },
+      "Tranmere": {
+        "aliases": []
+      },
+      "Walsall": {
+        "aliases": []
+      },
+      "York": {
+        "aliases": []
+      }
+    }
+  },
+  "EC": {
+    "season": "2026/2027",
+    "teams": {
+      "Aldershot": {
+        "aliases": []
+      },
+      "Altrincham": {
+        "aliases": []
+      },
+      "Barrow": {
+        "aliases": []
+      },
+      "Boreham Wood": {
+        "aliases": []
+      },
+      "Boston Utd": {
+        "aliases": []
+      },
+      "Carlisle": {
+        "aliases": []
+      },
+      "Eastleigh": {
+        "aliases": []
+      },
+      "Forest Green": {
+        "aliases": []
+      },
+      "Fylde": {
+        "aliases": []
+      },
+      "Gateshead": {
+        "aliases": []
+      },
+      "Halifax": {
+        "aliases": []
+      },
+      "Harrogate": {
+        "aliases": []
+      },
+      "Hartlepool": {
+        "aliases": []
+      },
+      "Hornchurch": {
+        "aliases": []
+      },
+      "Kidderminster": {
+        "aliases": []
+      },
+      "Scunthorpe": {
+        "aliases": []
+      },
+      "Solihull": {
+        "aliases": []
+      },
+      "Southend": {
+        "aliases": []
+      },
+      "Sutton": {
+        "aliases": []
+      },
+      "Tamworth": {
+        "aliases": []
+      },
+      "Wealdstone": {
+        "aliases": []
+      },
+      "Woking": {
+        "aliases": []
+      },
+      "Worthing": {
+        "aliases": []
+      },
+      "Yeovil": {
+        "aliases": []
+      }
+    }
+  },
+  "F1": {
+    "season": "2026/2027",
+    "teams": {
+      "Angers": {
+        "aliases": []
+      },
+      "Auxerre": {
+        "aliases": []
+      },
+      "Brest": {
+        "aliases": []
+      },
+      "Le Havre": {
+        "aliases": []
+      },
+      "Le Mans": {
+        "aliases": []
+      },
+      "Lens": {
+        "aliases": []
+      },
+      "Lille": {
+        "aliases": []
+      },
+      "Lorient": {
+        "aliases": []
+      },
+      "Lyon": {
+        "aliases": []
+      },
+      "Marseille": {
+        "aliases": []
+      },
+      "Monaco": {
+        "aliases": []
+      },
+      "Nice": {
+        "aliases": []
+      },
+      "Paris FC": {
+        "aliases": []
+      },
+      "Paris SG": {
+        "aliases": []
+      },
+      "Rennes": {
+        "aliases": []
+      },
+      "Strasbourg": {
+        "aliases": []
+      },
+      "Toulouse": {
+        "aliases": []
+      },
+      "Troyes": {
+        "aliases": []
+      }
+    }
+  },
+  "F2": {
+    "season": "2026/2027",
+    "teams": {
+      "Annecy": {
+        "aliases": []
+      },
+      "Boulogne": {
+        "aliases": []
+      },
+      "Clermont": {
+        "aliases": []
+      },
+      "Dijon": {
+        "aliases": []
+      },
+      "Dunkerque": {
+        "aliases": []
+      },
+      "Grenoble": {
+        "aliases": []
+      },
+      "Guingamp": {
+        "aliases": []
+      },
+      "Laval": {
+        "aliases": []
+      },
+      "Metz": {
+        "aliases": []
+      },
+      "Montpellier": {
+        "aliases": []
+      },
+      "Nancy": {
+        "aliases": []
+      },
+      "Nantes": {
+        "aliases": []
+      },
+      "Pau FC": {
+        "aliases": []
+      },
+      "Red Star": {
+        "aliases": []
+      },
+      "Reims": {
+        "aliases": []
+      },
+      "Rodez": {
+        "aliases": []
+      },
+      "Sochaux": {
+        "aliases": []
+      },
+      "St Etienne": {
+        "aliases": []
+      }
+    }
+  },
+  "FIN": {
+    "season": "2026",
+    "teams": {
+      "AC Oulu": {
+        "aliases": []
+      },
+      "Gnistan": {
+        "aliases": []
+      },
+      "HJK": {
+        "aliases": []
+      },
+      "Ilves": {
+        "aliases": []
+      },
+      "Inter Turku": {
+        "aliases": []
+      },
+      "Jaro": {
+        "aliases": []
+      },
+      "KuPS": {
+        "aliases": []
+      },
+      "Lahti": {
+        "aliases": []
+      },
+      "Mariehamn": {
+        "aliases": []
+      },
+      "SJK": {
+        "aliases": []
+      },
+      "TPS": {
+        "aliases": []
+      },
+      "VPS": {
+        "aliases": []
+      }
+    }
+  },
+  "G1": {
+    "season": "2026/2027",
+    "teams": {
+      "AEK": {
+        "aliases": []
+      },
+      "Aris": {
+        "aliases": []
+      },
+      "Asteras Tripolis": {
+        "aliases": []
+      },
+      "Atromitos": {
+        "aliases": []
+      },
+      "Iraklis": {
+        "aliases": []
+      },
+      "Kalamata": {
+        "aliases": []
+      },
+      "Kifisia": {
+        "aliases": []
+      },
+      "Levadeiakos": {
+        "aliases": []
+      },
+      "OFI Crete": {
+        "aliases": []
+      },
+      "Olympiakos": {
+        "aliases": []
+      },
+      "PAOK": {
+        "aliases": []
+      },
+      "Panathinaikos": {
+        "aliases": []
+      },
+      "Panetolikos": {
+        "aliases": []
+      },
+      "Volos NFC": {
+        "aliases": []
+      }
+    }
+  },
+  "I1": {
+    "season": "2026/2027",
+    "teams": {
+      "Atalanta": {
+        "aliases": []
+      },
+      "Bologna": {
+        "aliases": []
+      },
+      "Cagliari": {
+        "aliases": []
+      },
+      "Como": {
+        "aliases": []
+      },
+      "Fiorentina": {
+        "aliases": []
+      },
+      "Frosinone": {
+        "aliases": []
+      },
+      "Genoa": {
+        "aliases": []
+      },
+      "Inter": {
+        "aliases": []
+      },
+      "Juventus": {
+        "aliases": []
+      },
+      "Lazio": {
+        "aliases": []
+      },
+      "Lecce": {
+        "aliases": []
+      },
+      "Milan": {
+        "aliases": []
+      },
+      "Monza": {
+        "aliases": []
+      },
+      "Napoli": {
+        "aliases": []
+      },
+      "Parma": {
+        "aliases": []
+      },
+      "Roma": {
+        "aliases": []
+      },
+      "Sassuolo": {
+        "aliases": []
+      },
+      "Torino": {
+        "aliases": []
+      },
+      "Udinese": {
+        "aliases": []
+      },
+      "Venezia": {
+        "aliases": []
+      }
+    }
+  },
+  "I2": {
+    "season": "2026/2027",
+    "teams": {
+      "Arezzo": {
+        "aliases": []
+      },
+      "Ascoli": {
+        "aliases": []
+      },
+      "Avellino": {
+        "aliases": []
+      },
+      "Benevento": {
+        "aliases": []
+      },
+      "Carrarese": {
+        "aliases": []
+      },
+      "Catanzaro": {
+        "aliases": []
+      },
+      "Cesena": {
+        "aliases": []
+      },
+      "Cremonese": {
+        "aliases": []
+      },
+      "Empoli": {
+        "aliases": []
+      },
+      "Juve Stabia": {
+        "aliases": []
+      },
+      "Mantova": {
+        "aliases": []
+      },
+      "Modena": {
+        "aliases": []
+      },
+      "Padova": {
+        "aliases": []
+      },
+      "Palermo": {
+        "aliases": []
+      },
+      "Pisa": {
+        "aliases": []
+      },
+      "Sampdoria": {
+        "aliases": []
+      },
+      "Sudtirol": {
+        "aliases": []
+      },
+      "Verona": {
+        "aliases": []
+      },
+      "Vicenza": {
+        "aliases": []
+      },
+      "Virtus Entella": {
+        "aliases": []
+      }
+    }
+  },
+  "IRL": {
+    "season": "2026",
+    "teams": {
+      "Bohemians": {
+        "aliases": []
+      },
+      "Derry City": {
+        "aliases": []
+      },
+      "Drogheda": {
+        "aliases": []
+      },
+      "Dundalk": {
+        "aliases": []
+      },
+      "Galway": {
+        "aliases": []
+      },
+      "Shamrock Rovers": {
+        "aliases": []
+      },
+      "Shelbourne": {
+        "aliases": []
+      },
+      "Sligo Rovers": {
+        "aliases": []
+      },
+      "St. Patricks": {
+        "aliases": []
+      },
+      "Waterford": {
+        "aliases": []
+      }
+    }
+  },
+  "JPN": {
+    "season": "2026/2027",
+    "teams": {
+      "Avispa Fukuoka": {
+        "aliases": []
+      },
+      "Cerezo Osaka": {
+        "aliases": []
+      },
+      "Chiba": {
+        "aliases": []
+      },
+      "FC Tokyo": {
+        "aliases": []
+      },
+      "Gamba Osaka": {
+        "aliases": []
+      },
+      "Kashima Antlers": {
+        "aliases": []
+      },
+      "Kashiwa Reysol": {
+        "aliases": []
+      },
+      "Kawasaki Frontale": {
+        "aliases": []
+      },
+      "Kyoto": {
+        "aliases": []
+      },
+      "Machida": {
+        "aliases": []
+      },
+      "Mito": {
+        "aliases": []
+      },
+      "Nagoya Grampus": {
+        "aliases": []
+      },
+      "Okayama": {
+        "aliases": []
+      },
+      "Sanfrecce Hiroshima": {
+        "aliases": []
+      },
+      "Shimizu S-Pulse": {
+        "aliases": []
+      },
+      "Urawa Reds": {
+        "aliases": []
+      },
+      "V-Varen Nagasaki": {
+        "aliases": []
+      },
+      "Verdy": {
+        "aliases": []
+      },
+      "Vissel Kobe": {
+        "aliases": []
+      },
+      "Yokohama F. Marinos": {
+        "aliases": []
+      }
+    }
+  },
+  "MEX": {
+    "season": "2026/2027",
+    "teams": {
+      "Atl. San Luis": {
+        "aliases": []
+      },
+      "Atlante": {
+        "aliases": []
+      },
+      "Atlas": {
+        "aliases": []
+      },
+      "Club America": {
+        "aliases": []
+      },
+      "Club Leon": {
+        "aliases": []
+      },
+      "Club Tijuana": {
+        "aliases": []
+      },
+      "Cruz Azul": {
+        "aliases": []
+      },
+      "Guadalajara Chivas": {
+        "aliases": []
+      },
+      "Juarez": {
+        "aliases": []
+      },
+      "Monterrey": {
+        "aliases": []
+      },
+      "Necaxa": {
+        "aliases": []
+      },
+      "Pachuca": {
+        "aliases": []
+      },
+      "Puebla": {
+        "aliases": []
+      },
+      "Queretaro": {
+        "aliases": []
+      },
+      "Santos Laguna": {
+        "aliases": []
+      },
+      "Tigres UANL": {
+        "aliases": []
+      },
+      "Toluca": {
+        "aliases": []
+      },
+      "UNAM Pumas": {
+        "aliases": []
+      }
+    }
+  },
+  "N1": {
+    "season": "2026/2027",
+    "teams": {
+      "AZ Alkmaar": {
+        "aliases": []
+      },
+      "Ajax": {
+        "aliases": []
+      },
+      "Cambuur": {
+        "aliases": []
+      },
+      "Den Haag": {
+        "aliases": []
+      },
+      "Excelsior": {
+        "aliases": []
+      },
+      "Feyenoord": {
+        "aliases": []
+      },
+      "For Sittard": {
+        "aliases": []
+      },
+      "Go Ahead Eagles": {
+        "aliases": []
+      },
+      "Groningen": {
+        "aliases": []
+      },
+      "Heerenveen": {
+        "aliases": []
+      },
+      "Nijmegen": {
+        "aliases": []
+      },
+      "PSV Eindhoven": {
+        "aliases": []
+      },
+      "Sparta Rotterdam": {
+        "aliases": []
+      },
+      "Telstar": {
+        "aliases": []
+      },
+      "Twente": {
+        "aliases": []
+      },
+      "Utrecht": {
+        "aliases": []
+      },
+      "Willem II": {
+        "aliases": []
+      },
+      "Zwolle": {
+        "aliases": []
+      }
+    }
+  },
+  "NOR": {
+    "season": "2026",
+    "teams": {
+      "Aalesund": {
+        "aliases": []
+      },
+      "Bodo/Glimt": {
+        "aliases": []
+      },
+      "Brann": {
+        "aliases": []
+      },
+      "Fredrikstad": {
+        "aliases": []
+      },
+      "HamKam": {
+        "aliases": []
+      },
+      "KFUM Oslo": {
+        "aliases": []
+      },
+      "Kristiansund": {
+        "aliases": []
+      },
+      "Lillestrom": {
+        "aliases": []
+      },
+      "Molde": {
+        "aliases": []
+      },
+      "Rosenborg": {
+        "aliases": []
+      },
+      "Sandefjord": {
+        "aliases": []
+      },
+      "Sarpsborg 08": {
+        "aliases": []
+      },
+      "Start": {
+        "aliases": []
+      },
+      "Tromso": {
+        "aliases": []
+      },
+      "Valerenga": {
+        "aliases": []
+      },
+      "Viking": {
+        "aliases": []
+      }
+    }
+  },
+  "P1": {
+    "season": "2026/2027",
+    "teams": {
+      "Academico Viseu": {
+        "aliases": []
+      },
+      "Alverca": {
+        "aliases": []
+      },
+      "Arouca": {
+        "aliases": []
+      },
+      "Benfica": {
+        "aliases": []
+      },
+      "Casa Pia": {
+        "aliases": []
+      },
+      "Estoril": {
+        "aliases": []
+      },
+      "Estrela": {
+        "aliases": []
+      },
+      "Famalicao": {
+        "aliases": []
+      },
+      "Gil Vicente": {
+        "aliases": []
+      },
+      "Guimaraes": {
+        "aliases": []
+      },
+      "Maritimo": {
+        "aliases": []
+      },
+      "Moreirense": {
+        "aliases": []
+      },
+      "Nacional": {
+        "aliases": []
+      },
+      "Porto": {
+        "aliases": []
+      },
+      "Rio Ave": {
+        "aliases": []
+      },
+      "Santa Clara": {
+        "aliases": []
+      },
+      "Sp Braga": {
+        "aliases": []
+      },
+      "Sp Lisbon": {
+        "aliases": []
+      }
+    }
+  },
+  "POL": {
+    "season": "2026/2027",
+    "teams": {
+      "Cracovia": {
+        "aliases": []
+      },
+      "GKS Katowice": {
+        "aliases": []
+      },
+      "Gornik Zabrze": {
+        "aliases": []
+      },
+      "Jagiellonia": {
+        "aliases": []
+      },
+      "Korona Kielce": {
+        "aliases": []
+      },
+      "Lech Poznan": {
+        "aliases": []
+      },
+      "Legia": {
+        "aliases": []
+      },
+      "Motor Lublin": {
+        "aliases": []
+      },
+      "Piast Gliwice": {
+        "aliases": []
+      },
+      "Pogon Szczecin": {
+        "aliases": []
+      },
+      "Radomiak Radom": {
+        "aliases": []
+      },
+      "Rakow": {
+        "aliases": []
+      },
+      "Slask Wroclaw": {
+        "aliases": []
+      },
+      "Widzew Lodz": {
+        "aliases": []
+      },
+      "Wieczysta Krakow": {
+        "aliases": []
+      },
+      "Wisla": {
+        "aliases": []
+      },
+      "Wisla Plock": {
+        "aliases": []
+      },
+      "Zaglebie": {
+        "aliases": []
+      }
+    }
+  },
+  "ROU": {
+    "season": "2026/2027",
+    "teams": {
+      "CFR Cluj": {
+        "aliases": []
+      },
+      "Corvinul": {
+        "aliases": []
+      },
+      "Csikszereda M. Ciuc": {
+        "aliases": []
+      },
+      "Dinamo Bucuresti": {
+        "aliases": []
+      },
+      "FC Arges": {
+        "aliases": []
+      },
+      "FC Botosani": {
+        "aliases": []
+      },
+      "FC Rapid Bucuresti": {
+        "aliases": []
+      },
+      "FC Voluntari": {
+        "aliases": []
+      },
+      "FCSB": {
+        "aliases": []
+      },
+      "Farul Constanta": {
+        "aliases": []
+      },
+      "Otelul": {
+        "aliases": []
+      },
+      "Petrolul": {
+        "aliases": []
+      },
+      "Sepsi Sf. Gheorghe": {
+        "aliases": []
+      },
+      "U. Cluj": {
+        "aliases": []
+      },
+      "UTA Arad": {
+        "aliases": []
+      },
+      "Univ. Craiova": {
+        "aliases": []
+      }
+    }
+  },
+  "RUS": {
+    "season": "2026/2027",
+    "teams": {
+      "Akhmat Grozny": {
+        "aliases": []
+      },
+      "Akron Togliatti": {
+        "aliases": []
+      },
+      "Baltika": {
+        "aliases": []
+      },
+      "CSKA Moscow": {
+        "aliases": []
+      },
+      "Dynamo Makhachkala": {
+        "aliases": []
+      },
+      "Dynamo Moscow": {
+        "aliases": []
+      },
+      "FK Rostov": {
+        "aliases": []
+      },
+      "Fakel Voronezh": {
+        "aliases": []
+      },
+      "Krasnodar": {
+        "aliases": []
+      },
+      "Krylya Sovetov": {
+        "aliases": []
+      },
+      "Lokomotiv Moscow": {
+        "aliases": []
+      },
+      "Orenburg": {
+        "aliases": []
+      },
+      "Rodina Moscow": {
+        "aliases": []
+      },
+      "Rubin Kazan": {
+        "aliases": []
+      },
+      "Spartak Moscow": {
+        "aliases": []
+      },
+      "Zenit": {
+        "aliases": []
+      }
+    }
+  },
+  "SC0": {
+    "season": "2026/2027",
+    "teams": {
+      "Aberdeen": {
+        "aliases": []
+      },
+      "Celtic": {
+        "aliases": []
+      },
+      "Dundee": {
+        "aliases": []
+      },
+      "Dundee United": {
+        "aliases": []
+      },
+      "Falkirk": {
+        "aliases": []
+      },
+      "Hearts": {
+        "aliases": []
+      },
+      "Hibernian": {
+        "aliases": []
+      },
+      "Kilmarnock": {
+        "aliases": []
+      },
+      "Motherwell": {
+        "aliases": []
+      },
+      "Rangers": {
+        "aliases": []
+      },
+      "St Johnstone": {
+        "aliases": []
+      },
+      "St Mirren": {
+        "aliases": []
+      }
+    }
+  },
+  "SC1": {
+    "season": "2026/2027",
+    "teams": {
+      "Arbroath": {
+        "aliases": []
+      },
+      "Ayr": {
+        "aliases": []
+      },
+      "Dunfermline": {
+        "aliases": []
+      },
+      "Inverness C": {
+        "aliases": []
+      },
+      "Livingston": {
+        "aliases": []
+      },
+      "Morton": {
+        "aliases": []
+      },
+      "Partick": {
+        "aliases": []
+      },
+      "Queens Park": {
+        "aliases": []
+      },
+      "Raith Rvs": {
+        "aliases": []
+      },
+      "Stenhousemuir": {
+        "aliases": []
+      }
+    }
+  },
+  "SC2": {
+    "season": "2026/2027",
+    "teams": {
+      "Airdrie Utd": {
+        "aliases": []
+      },
+      "Alloa": {
+        "aliases": []
+      },
+      "Cove Rangers": {
+        "aliases": []
+      },
+      "East Fife": {
+        "aliases": []
+      },
+      "East Kilbride": {
+        "aliases": []
+      },
+      "Hamilton": {
+        "aliases": []
+      },
+      "Montrose": {
+        "aliases": []
+      },
+      "Peterhead": {
+        "aliases": []
+      },
+      "Queen of Sth": {
+        "aliases": []
+      },
+      "Ross County": {
+        "aliases": []
+      }
+    }
+  },
+  "SC3": {
+    "season": "2026/2027",
+    "teams": {
+      "Annan Athletic": {
+        "aliases": []
+      },
+      "Clyde": {
+        "aliases": []
+      },
+      "Dumbarton": {
+        "aliases": []
+      },
+      "Edinburgh City": {
+        "aliases": []
+      },
+      "Elgin": {
+        "aliases": []
+      },
+      "Forfar": {
+        "aliases": []
+      },
+      "Kelty Hearts": {
+        "aliases": []
+      },
+      "Spartans": {
+        "aliases": []
+      },
+      "Stirling": {
+        "aliases": []
+      },
+      "Stranraer": {
+        "aliases": []
+      }
+    }
+  },
+  "SP1": {
+    "season": "2026/2027",
+    "teams": {
+      "Alaves": {
+        "aliases": []
+      },
+      "Ath Bilbao": {
+        "aliases": []
+      },
+      "Ath Madrid": {
+        "aliases": []
+      },
+      "Barcelona": {
+        "aliases": []
+      },
+      "Betis": {
+        "aliases": []
+      },
+      "Celta": {
+        "aliases": []
+      },
+      "Elche": {
+        "aliases": []
+      },
+      "Espanol": {
+        "aliases": []
+      },
+      "Getafe": {
+        "aliases": []
+      },
+      "La Coruna": {
+        "aliases": []
+      },
+      "Levante": {
+        "aliases": []
+      },
+      "Malaga": {
+        "aliases": []
+      },
+      "Osasuna": {
+        "aliases": []
+      },
+      "Real Madrid": {
+        "aliases": []
+      },
+      "Santander": {
+        "aliases": []
+      },
+      "Sevilla": {
+        "aliases": []
+      },
+      "Sociedad": {
+        "aliases": []
+      },
+      "Valencia": {
+        "aliases": []
+      },
+      "Vallecano": {
+        "aliases": []
+      },
+      "Villarreal": {
+        "aliases": []
+      }
+    }
+  },
+  "SP2": {
+    "season": "2026/2027",
+    "teams": {
+      "Albacete": {
+        "aliases": []
+      },
+      "Almeria": {
+        "aliases": []
+      },
+      "Andorra": {
+        "aliases": []
+      },
+      "Burgos": {
+        "aliases": []
+      },
+      "Cadiz": {
+        "aliases": []
+      },
+      "Castellon": {
+        "aliases": []
+      },
+      "Celta B": {
+        "aliases": []
+      },
+      "Ceuta": {
+        "aliases": []
+      },
+      "Cordoba": {
+        "aliases": []
+      },
+      "Eibar": {
+        "aliases": []
+      },
+      "Eldense": {
+        "aliases": []
+      },
+      "Girona": {
+        "aliases": []
+      },
+      "Granada": {
+        "aliases": []
+      },
+      "Las Palmas": {
+        "aliases": []
+      },
+      "Leganes": {
+        "aliases": []
+      },
+      "Mallorca": {
+        "aliases": []
+      },
+      "Oviedo": {
+        "aliases": []
+      },
+      "Sabadell": {
+        "aliases": []
+      },
+      "Sociedad B": {
+        "aliases": []
+      },
+      "Sp Gijon": {
+        "aliases": []
+      },
+      "Tenerife": {
+        "aliases": []
+      },
+      "Valladolid": {
+        "aliases": []
+      }
+    }
+  },
+  "SWE": {
+    "season": "2026",
+    "teams": {
+      "AIK": {
+        "aliases": []
+      },
+      "Brommapojkarna": {
+        "aliases": []
+      },
+      "Degerfors": {
+        "aliases": []
+      },
+      "Djurgarden": {
+        "aliases": []
+      },
+      "Elfsborg": {
+        "aliases": []
+      },
+      "GAIS": {
+        "aliases": []
+      },
+      "Goteborg": {
+        "aliases": []
+      },
+      "Hacken": {
+        "aliases": []
+      },
+      "Halmstad": {
+        "aliases": []
+      },
+      "Hammarby": {
+        "aliases": []
+      },
+      "Kalmar": {
+        "aliases": []
+      },
+      "Malmo FF": {
+        "aliases": []
+      },
+      "Mjallby": {
+        "aliases": []
+      },
+      "Orgryte": {
+        "aliases": []
+      },
+      "Sirius": {
+        "aliases": []
+      },
+      "Vasteras SK": {
+        "aliases": []
+      }
+    }
+  },
+  "SWZ": {
+    "season": "2026/2027",
+    "teams": {
+      "Basel": {
+        "aliases": []
+      },
+      "Grasshoppers": {
+        "aliases": []
+      },
+      "Lausanne": {
+        "aliases": []
+      },
+      "Lugano": {
+        "aliases": []
+      },
+      "Luzern": {
+        "aliases": []
+      },
+      "Servette": {
+        "aliases": []
+      },
+      "Sion": {
+        "aliases": []
+      },
+      "St. Gallen": {
+        "aliases": []
+      },
+      "Thun": {
+        "aliases": []
+      },
+      "Vaduz": {
+        "aliases": []
+      },
+      "Young Boys": {
+        "aliases": []
+      },
+      "Zurich": {
+        "aliases": []
+      }
+    }
+  },
+  "T1": {
+    "season": "2026/2027",
+    "teams": {
+      "Alanyaspor": {
+        "aliases": []
+      },
+      "Amedspor": {
+        "aliases": []
+      },
+      "Besiktas": {
+        "aliases": []
+      },
+      "Buyuksehyr": {
+        "aliases": []
+      },
+      "Corum": {
+        "aliases": []
+      },
+      "Erzurumspor": {
+        "aliases": []
+      },
+      "Eyupspor": {
+        "aliases": []
+      },
+      "Fenerbahce": {
+        "aliases": []
+      },
+      "Galatasaray": {
+        "aliases": []
+      },
+      "Gaziantep": {
+        "aliases": []
+      },
+      "Genclerbirligi": {
+        "aliases": []
+      },
+      "Goztep": {
+        "aliases": []
+      },
+      "Kasimpasa": {
+        "aliases": []
+      },
+      "Kocaelispor": {
+        "aliases": []
+      },
+      "Konyaspor": {
+        "aliases": []
+      },
+      "Rizespor": {
+        "aliases": []
+      },
+      "Samsunspor": {
+        "aliases": []
+      },
+      "Trabzonspor": {
+        "aliases": []
+      }
+    }
+  },
+  "USA": {
+    "season": "2026",
+    "teams": {
+      "Atlanta Utd": {
+        "aliases": []
+      },
+      "Austin FC": {
+        "aliases": []
+      },
+      "CF Montreal": {
+        "aliases": []
+      },
+      "Charlotte": {
+        "aliases": []
+      },
+      "Chicago Fire": {
+        "aliases": []
+      },
+      "Colorado Rapids": {
+        "aliases": []
+      },
+      "Columbus Crew": {
+        "aliases": []
+      },
+      "DC United": {
+        "aliases": []
+      },
+      "FC Cincinnati": {
+        "aliases": []
+      },
+      "FC Dallas": {
+        "aliases": []
+      },
+      "Houston Dynamo": {
+        "aliases": []
+      },
+      "Inter Miami": {
+        "aliases": []
+      },
+      "Los Angeles FC": {
+        "aliases": []
+      },
+      "Los Angeles Galaxy": {
+        "aliases": []
+      },
+      "Minnesota United": {
+        "aliases": []
+      },
+      "Nashville SC": {
+        "aliases": []
+      },
+      "New England Revolution": {
+        "aliases": []
+      },
+      "New York City": {
+        "aliases": []
+      },
+      "New York Red Bulls": {
+        "aliases": []
+      },
+      "Orlando City": {
+        "aliases": []
+      },
+      "Philadelphia Union": {
+        "aliases": []
+      },
+      "Portland Timbers": {
+        "aliases": []
+      },
+      "Real Salt Lake": {
+        "aliases": []
+      },
+      "San Diego FC": {
+        "aliases": []
+      },
+      "San Jose Earthquakes": {
+        "aliases": []
+      },
+      "Seattle Sounders": {
+        "aliases": []
+      },
+      "Sporting Kansas City": {
+        "aliases": []
+      },
+      "St. Louis City": {
+        "aliases": []
+      },
+      "Toronto FC": {
+        "aliases": []
+      },
+      "Vancouver Whitecaps": {
+        "aliases": []
+      }
+    }
+  }
+}

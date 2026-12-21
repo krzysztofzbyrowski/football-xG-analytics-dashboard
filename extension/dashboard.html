@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Football Analytics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">⚽ Football Analytics</div>
+    <nav class="tabs">
+      <button class="tab active" data-view="matches">Mecze i statystyki</button>
+      <button class="tab" data-view="ai">Tryb AI</button>
+    </nav>
+    <div class="meta" id="meta"></div>
+    <button class="icon-btn" id="settings-btn" title="Ustawienia">⚙</button>
+  </header>
+  <div id="alerts"></div>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main" id="main"><div class="empty">Ładowanie danych…</div></main>
+  </div>
+  <dialog id="settings">
+    <form method="dialog" class="settings-form">
+      <h3>Ustawienia</h3>
+      <label>Adres danych
+        <input type="text" id="data-url" placeholder="puste = dane z GitHuba (aktualizowane automatycznie)">
+      </label>
+      <p class="hint">Puste – dane z Twojego repozytorium na GitHubie. Wpisz <code>data/</code>, żeby używać danych z folderu rozszerzenia (po ręcznym uruchomieniu run_pipeline.bat).</p>
+      <label class="check"><input type="checkbox" id="show-dismissed"> Pokazuj ukryte alerty</label>
+      <div class="row-end">
+        <button value="cancel" class="btn ghost">Anuluj</button>
+        <button value="save" class="btn" id="settings-save">Zapisz</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="dashboard.js"></script>
+</body>
+</html>

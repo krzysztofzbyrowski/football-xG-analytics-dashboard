@@ -1,76 +1,51 @@
-# Football Data Engineering Pipeline & xG Analytics ⚽
+# Football Analytics – statystyki sezonowe, nadchodzące mecze i tryb AI
 
-## Project Overview
-This project implements a robust **End-to-End (E2E) Data Pipeline** designed to consolidate football match data from disparate sources into a unified analytical database. 
+Pipeline pobiera dane 38 lig z [football-data.co.uk](https://www.football-data.co.uk/): 22 ligi z pełnymi statystykami (w 17 z nich również xG) oraz 16 lig z wynikami i kursami. Na tej podstawie liczy statystyki i przewidywania, a wyniki pokazuje rozszerzenie Chrome.
 
-The core objective of this system is to bridge the gap between **traditional match statistics** (goals, corners, cards) and **advanced metrics** (Expected Goals - xG). By integrating these two distinct datasets, the pipeline enables deeper performance analysis, allowing for the identification of team overperformance and underperformance trends.
+## Struktura
 
-![Database Preview](preview.png)
+| Ścieżka | Opis |
+|---|---|
+| `run_pipeline.py` / `run_pipeline.bat` | Uruchomienie całego procesu |
+| `config/leagues.json` | Ligi: liczba drużyn, format sezonu (liga / podział na grupy / baraże) |
+| `config/teams.json` | Rejestr drużyn i aliasy nazw (tworzony automatycznie, można edytować) |
+| `src/fta/` | Kod: pobieranie, parsowanie, walidacja drużyn, model, eksport |
+| `extension/` | Rozszerzenie Chrome (dashboard + tryb AI) |
+| `extension/data/` | Dane wygenerowane przez pipeline (JSON) |
+| `data/football.db` | SQLite z tabelami `matches` i `fixtures` – do własnych analiz |
 
-## 🏗️ Data Architecture
+## Uruchomienie
 
-The system aggregates data from two independent sources, requiring complex entity mapping and data normalization:
+```
+python run_pipeline.py
+```
 
-1.  **Primary Source (Match Stats):** * *Source:* `football-data.co.uk`
-    * *Data:* Full-time results, half-time scores, shots, corners, red/yellow cards.
-    * *Method:* HTTP Request Scraping.
+Wymagany jest Python 3.10+. Nie trzeba instalować dodatkowych bibliotek.
 
-2.  **Secondary Source (Advanced Metrics):**
-    * *Source:* `Understat.com`
-    * *Data:* Expected Goals (xG) and Expected Goals Against (xGA).
-    * *Method:* Dynamic scraping using **Selenium** (JavaScript execution extraction).
+## Automatyczna aktualizacja (GitHub Actions)
 
-## ⚙️ Key Features
+Workflow `.github/workflows/update-data.yml` uruchamia pipeline codziennie o 06:30 i 17:30 (czas polski) na serwerach GitHuba. Jeśli pojawiły się nowe dane, zapisuje je w repozytorium. Rozszerzenie pobiera dane z `raw.githubusercontent.com`, a gdy GitHub jest niedostępny, korzysta z kopii w folderze `extension/data`.
 
-* **Multi-Source Integration:** Successfully merges datasets with different schema structures and naming conventions (e.g., handling "Man City" vs. "Manchester City" discrepancies via a custom mapping layer).
-* **Automated ETL Process:** * **Extract:** Scrapers run automatically to fetch the latest CSVs and JSON payloads.
-    * **Transform:** Pandas is used for cleaning, date standardization, and fuzzy matching of team entities.
-    * **Load:** Cleaned data is persisted into a **SQLite** relational database for efficient querying.
-* **Scalability:** The modular design allows for easy addition of new leagues or data sources.
-* **Scheduler Ready:** Scripts are optimized to run via Task Scheduler or Cron jobs for weekly updates.
+Ręczne uruchomienie: zakładka **Actions** → **Aktualizacja danych** → **Run workflow**.
 
-## 🛠️ Tech Stack
+## Alerty o drużynach
 
-* **Language:** Python 3.11+
-* **Data Manipulation:** Pandas, NumPy
-* **Web Scraping:** Selenium (Chrome WebDriver), BeautifulSoup4, Requests
-* **Database:** SQLite
-* **Version Control:** Git & GitHub
+Po każdym pobraniu lista drużyn w każdej lidze jest porównywana z `config/teams.json`. Alert w dashboardzie pojawia się, gdy:
 
-## 🚀 How to Run
+- zaczyna się nowy sezon (pokazane są drużyny, które awansowały i spadły);
+- w danych pojawia się nieznana nazwa drużyny (z podpowiedzią aliasu);
+- drużyna nie ma meczów, choć pozostałe już je rozegrały;
+- liczba drużyn różni się od oczekiwanej;
+- ta sama drużyna występuje pod dwiema nazwami.
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/YOUR_USERNAME/football-data-pipeline.git](https://github.com/YOUR_USERNAME/football-data-pipeline.git)
-    cd football-data-pipeline
-    ```
-**Prerequisites:**
-* Python 3.11+
-* **Google Chrome** browser installed (required for Selenium scraping).
+Aby połączyć dwie nazwy jednej drużyny, dopisz alias w `config/teams.json`:
 
-2.  **Install dependencies:**
-    ```bash
-    pip install -r requirements.txt
-    ```
+```json
+"E0": { "teams": { "Nott'm Forest": { "aliases": ["Nottingham Forest"], "display": "Nottingham Forest" } } }
+```
 
-3.  **Run the pipeline:**
-    You can run the modules individually or use the batch script.
-    * *Step 1 (Scrape Leagues):* `python src/scraper/football_data_scraper.py`
-    * *Step 2 (Scrape xG):* `python src/scraper/xg_scraper.py`
-    * *Step 3 (ETL & Merge):* `python src/database/data_loader.py`
+## Model (tryb AI)
 
-4.  **Automated Scheduling (Optional):**
-    To run the pipeline automatically (e.g., weekly), utilize the provided batch script `run_pipeline.bat`.
-    * Open **Windows Task Scheduler**.
-    * Create a Basic Task.
-    * Set the trigger to **Weekly**.
-    * Action: **Start a program** -> select `run_pipeline.bat`.
+Oczekiwana wartość wskaźnika w meczu A–B łączy siłę „za” A u siebie z tym, ile B traci na wyjeździe, i odwrotnie. Średnie przy małej liczbie meczów są ściągane do średniej drużyny i ligi. Prawdopodobieństwa linii pochodzą z rozkładu Poissona albo ujemnego dwumianowego.
 
-## 📊 Sample Insights
-Once the database is built, analysts can run queries to find statistical anomalies, such as:
-* Teams with high xG but low actual goal count (Underperformers).
-* Defensive efficiency analysis (Goals Conceded vs. xGA).
-* Home vs. Away performance splits.
-
----
-*Author: Krzysztof Zbyrowski*
+Backtest przewiduje każdy rozegrany mecz wyłącznie na podstawie meczów wcześniejszych. Dashboard pokazuje na tej podstawie, jak często typy o danej pewności faktycznie trafiały.

@@ -1,0 +1,1 @@
+# Pipeline korzysta wyłącznie z biblioteki standardowej Pythona 3.10+ – nie trzeba nic instalować.
